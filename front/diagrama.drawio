@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram id="DER" name="DER">
+    <mxGraphModel dx="872" dy="1642" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="usuario" value="usuario" style="shape=swimlane;childLayout=stackLayout;horizontal=1;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="130" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="usuario_attrs" value="pk id : number&#xa;name : string&#xa;email : string&#xa;age : number" style="text;align=left;verticalAlign=top;spacingLeft=4;" parent="usuario" vertex="1">
+          <mxGeometry y="40" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="turno" value="turno" style="shape=swimlane;childLayout=stackLayout;horizontal=1;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="300" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="turno_attrs" value="pk id : number&#xa;fk usuario_id : number&#xa;fecha : date&#xa;hora : number&#xa;estado : string" style="text;align=left;verticalAlign=top;spacingLeft=4;" parent="turno" vertex="1">
+          <mxGeometry y="40" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="credenciales" value="credenciales" style="shape=swimlane;childLayout=stackLayout;horizontal=1;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="-80" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="credenciales_attrs" value="pk id : number&#xa;fk usuario_id : number&#xa;contraseña : string&#xa;fecha_creacion : timestamp&#xa;fecha_ultima_act : timestamp&#xa;intentos_fallidos : number&#xa;bloqueo : boolean&#xa;clave_recuperada : string" style="text;align=left;verticalAlign=top;spacingLeft=4;" parent="credenciales" vertex="1">
+          <mxGeometry y="40" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="correo" value="correo" style="shape=swimlane;childLayout=stackLayout;horizontal=1;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="160" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="correo_attrs" value="pk id : number&#xa;fk usuario_id : number&#xa;tipo_email : string&#xa;contenido : string&#xa;fecha_envio : timestamp" style="text;align=left;verticalAlign=top;spacingLeft=4;" parent="correo" vertex="1">
+          <mxGeometry y="40" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="horario" value="horario_atencion" style="shape=swimlane;childLayout=stackLayout;horizontal=1;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="450" y="400" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="horario_attrs" value="id : number&#xa;dia_semana : string&#xa;hora_inicio : timestamp&#xa;hora_fin : timestamp" style="text;align=left;verticalAlign=top;spacingLeft=4;" parent="horario" vertex="1">
+          <mxGeometry y="40" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_usuario_turno" style="endArrow=classicThin;exitX=0;exitY=0.125;exitDx=0;exitDy=0;exitPerimeter=0;endFill=1;" parent="1" source="usuario_attrs" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="180" as="sourcePoint" />
+            <mxPoint x="70" y="350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="70" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_usuario_correo" style="endArrow=block;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="180" as="sourcePoint" />
+            <mxPoint x="380" y="210" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="340" y="180" />
+              <mxPoint x="340" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jbkHJi7pbkLxDBwcWf3X-3" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="70" y="350" as="sourcePoint" />
+            <mxPoint x="100" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jbkHJi7pbkLxDBwcWf3X-4" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.083;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="credenciales_attrs">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="130" as="sourcePoint" />
+            <mxPoint x="170" y="-30" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="170" y="-30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

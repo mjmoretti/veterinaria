@@ -1,0 +1,40 @@
+USER STORIES
+1-Autenticación de usuarios:
+•Como usuario quiero poder registrarme e iniciar sesión en la página de la veterinaria de mi mascota para poder sacar un turno en las diferentes especialidades.
+•Criterios de aceptación:
+•En el registro debe agregar un correo que será su usuario y una contraseña para poder ser autenticado.
+•El usuario no podrá sacar un turno sino está registrado.
+
+2-Turnos:
+•Como usuario debo poder agendar un turno con una fecha y hora específicas, dentro del horario de atención al cliente (lunes a viernes de 9 a 19 hs).
+•Criterios de aceptación:
+•El usuario no podrá sacar más de un turno con la misma hora el mismo día.
+•Se mostrará un error si el usuario desea sacar un turno fuera del horario de atención o si la fecha es anterior a la fecha del día que se saca el turno.
+
+3-Visualización de turnos reservados:
+•Como usuario quiero poder ver todos mis turnos reservados, incluido un historial de turnos pasados.
+•Criterios de aceptación:
+•El usuario podrá ver una lista de sus turnos con la fecha y hora elegidos.
+•El usuario deberá poder cancelar sus turnos dentro del tiempo previsto.
+
+4-Cancelación de turnos:
+•Como usuario quiero poder cancelar mi turno hasta 24 horas antes de la fecha reservada.
+•Criterios de aceptación:
+•Al apretar el botón de cancelar se le preguntará al usuario si está seguro de dicha acción.
+•El turno debe desaparecer del listado de turnos activos.
+
+5-Confirmación de la cuenta por correo electrónico:
+•Como usuario quiero recibir una confirmación de "cuenta creada exitosamente” a mi casilla de correo registrada.
+•Criterios de aceptación:
+•El sistema debe enviar un correo de confirmación inmediatamente después
+                             de que el usuario complete el proceso de registro.
+
+6-Confirmación de turnos por correo electrónico:
+•Como usuario quiero recibir una confirmación del turno agendado o cancelado a mi correo electrónico.
+•Criterios de aceptación: 
+•El sistema debe enviar un correo de confirmación del turno con los datos de la fecha y hora del mismo.
+•El sistema debe enviar un correo de confirmación de la cancelación del turno.
+•El correo debe ser enviado a la dirección asociada a la cuenta del usuario. 
+
+
+

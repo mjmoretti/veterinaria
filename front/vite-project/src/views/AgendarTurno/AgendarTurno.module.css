@@ -1,0 +1,109 @@
+:global(main) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 100px);
+  background-color: #e3c5c5;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background-color:  #c1c7c9;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    width: 30%;
+    margin-top: 20px;
+}
+
+.title {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2rem;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.form {
+    width: 100%;
+    max-width: 400px;
+}
+
+.formGroup{
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.label {
+    display: block;
+    margin-bottom: 5px;
+    color: blue;
+}
+
+.input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+
+.errorInput {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid red;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #ffe6e6;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.input:focus,
+.errorInput:focus {
+    border-color: #22577a;
+    box-shadow: 0 0 5px rgba(34, 87, 122, 0.3);
+}
+
+
+.input::placeholder,
+.errorInput::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+
+.error {
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+
+.submitButton {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color:  #38383a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.submitButton:disabled {
+    background-color: #b9aeae;
+    cursor: not-allowed;
+}
+
+.submitButton:hover:enabled {
+    background-color: #1b4965;
+}

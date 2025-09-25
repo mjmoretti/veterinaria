@@ -1,0 +1,85 @@
+.cardturno {
+  background-color: #c1c7c9; 
+  color: #050000;
+  border-radius: 8px;
+  padding: 16px;
+  width: 320px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: solid black;
+  height: 180px;
+}
+
+.cardheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.cardheaderh3 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.status {
+  background-color: #38383a; 
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #c1c7c9;
+}
+
+.estadoactive {
+  background-color: #226d4d;
+}
+.estadoinactive{
+    background-color: chocolate;
+}
+.cardbody p {
+  margin: 6px 0;
+  color: #000;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 20px;  
+}
+
+.cardbody span {
+  background: #f2f2f2;    
+  color: #000;
+  padding: 4px 8px;
+  border-radius: 4px;
+  
+}
+
+.cancelButton {
+  align-self: center;            
+  padding: 6px 12px;             
+  background-color: #d9534f;    
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: auto;                   
+  min-width: 120px;              
+  text-align: center;
+}
+
+.cancelButton:hover:not(:disabled) {
+  background-color: #c9302c;     
+}
+
+.cancelButton:disabled,
+.disabled {
+  background-color: #f0a6a4;
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}

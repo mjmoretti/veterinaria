@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  font-family: Arial, sans-serif;
+  padding: 0;
+  margin: 0; 
+  background-color: #e3c5c5;
+}
+
+.header {
+  display: flex;
+  padding: 1rem 3rem;
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo {
+  height: 40px;
+}
+
+.banner {
+  position: relative;
+  text-align: center;
+  text-align: center;
+  height: 84vh;  
+  overflow: hidden; 
+  display: flex;
+  flex-direction: column;
+}
+
+.imagenBanner {
+  width: 100%;
+  display: block;
+  height: 100%; 
+  object-fit: cover; 
+}
+
+.textos {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+ transform: translateY(-165%);
+  text-align: left;
+  color: black;
+ margin-bottom: 200px;
+ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.textos h1 {
+  line-height: 1.1;
+  margin: 0;
+  font-size: 2.5rem; 
+  line-height: 1.2;
+  margin: 0;
+}
+
+.textos p {
+  font-size: 1.50rem;
+  margin-bottom: 0.5rem;
+  color: rgb(123, 128, 128);
+}
+
