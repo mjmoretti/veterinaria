@@ -101,7 +101,7 @@ export const dateTimeValidates = (inputs) =>{
     }else if (selectedDateTime < now){
         errors.date = "No puedes seleccionar una fecha pasada"
     }else if (selectedDateTime < twentyFourHoursLater){
-        errors.date ="Debes seleccionaruna fecha con al menos 24 horas de anticipación"
+        errors.date ="Debes seleccionar una fecha con al menos 24 horas de anticipación"
     }else if (selectedDateTime.getDay()=== 0 ||selectedDateTime.getDay()===6){
         errors.date ="No se pueden agendar turnos los fines de semana"
     }
