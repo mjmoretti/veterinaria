@@ -34,12 +34,6 @@
   color: #c1c7c9;
 }
 
-.estadoactive {
-  background-color: #226d4d;
-}
-.estadoinactive{
-    background-color: chocolate;
-}
 .cardbody p {
   margin: 6px 0;
   color: #000;

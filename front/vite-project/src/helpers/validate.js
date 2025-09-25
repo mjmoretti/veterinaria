@@ -83,8 +83,8 @@ return errors
 const isTimeValid = (time)=>{
     const [hour, minute] = time.split(":").map(Number)
     const totalMinutes = hour * 60 + minute
-    const startTime = 9 * 60
-    const endTime = 19 * 60
+    const startTime = 8 * 60
+    const endTime = 18 * 60
 
     return totalMinutes >= startTime && totalMinutes< endTime
 }
@@ -109,7 +109,7 @@ export const dateTimeValidates = (inputs) =>{
     if(!time){
         errors.time = "La hora es obligatoria"
  } else if (!isTimeValid(time)){
-    errors.time = "La hora debe estar entre las 9 AM y las 7 PM"
+    errors.time = "La hora debe estar entre las 8 AM y las 6 PM"
  }
  return errors
 }
